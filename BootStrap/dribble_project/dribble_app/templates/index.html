@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dribbble Clone</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<nav>
+    <h2>Dribbble</h2>
+    <div>
+        <a href="#">Inspiration</a>
+        <a href="#">Find Work</a>
+        <a href="#">Learn Design</a>
+        <a href="#">Go Pro</a>
+        <a href="#">Sign In</a>
+        <a href="#" class="signup">Sign Up</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Discover the World's Best Designs</h1>
+    <p>Explore creative work from talented designers.</p>
+    <input type="text" placeholder="Search designs...">
+    <button>Search</button>
+</section>
+
+<section class="gallery">
+    <div class="card">
+        <img src="https://picsum.photos/400/300?random=1">
+        <h3>Creative Design</h3>
+        <p>Designer One ❤️ 120 Likes</p>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/400/300?random=2">
+        <h3>Website UI Design</h3>
+        <p>Designer Two ❤️ 95 Likes</p>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/400/300?random=3">
+        <h3>Mobile App Design</h3>
+        <p>Designer Three ❤️ 150 Likes</p>
+    </div>
+</section>
+
+<section class="join">
+    <h1>Find Your Next Design Inspiration</h1>
+    <p>Join a community of creative designers.</p>
+    <button>Join Dribbble</button>
+</section>
+
+<footer>
+    <p>Created by: Your Name | Register Number: Your Register Number</p>
+</footer>
+
+</body>
+</html>
